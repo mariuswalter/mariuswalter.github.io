@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marius Walter, PhD</title>
+<meta name="description" content="Marius Walter, virologist at the Fred Hutch Cancer Center. Research, publications and news.">
+<meta property="og:title" content="Marius Walter, PhD">
+<meta property="og:description" content="Virologist at the Fred Hutch Cancer Center.">
+<meta property="og:image" content="https://www.mariuswalter.com/assets/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2301696f'/><path d='M7 24V9l9 10 9-10v15' fill='none' stroke='white' stroke-width='2.5'/></svg>">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=boska@400,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#top" aria-label="Marius Walter, home">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 25V8l11 12L27 8v17"/></svg>
+    <span id="brand">Marius Walter</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#research">Research</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle dark mode">◐</button>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" id="top">
+    <p class="eyebrow" id="affil"></p>
+    <h1 id="name"></h1>
+    <p class="lead" id="tagline"></p>
+    <div class="links" id="links"></div>
+  </section>
+  <section id="research"><h2>Research</h2><div class="cards" id="research-list"></div></section>
+  <section id="publications"><h2>Selected publications</h2><ol class="pubs" id="pub-list"></ol></section>
+  <section id="news"><h2>News</h2><ul class="news" id="news-list"></ul></section>
+  <section id="contact"><h2>Contact</h2><p id="contact-text"></p></section>
+</main>
+<footer><span id="foot"></span></footer>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
