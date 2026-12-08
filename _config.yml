@@ -1,0 +1,40 @@
+title: Marius Walter, PhD
+description: Marius Walter is a virologist and molecular biologist at the Fred Hutch Cancer Center in Seattle, working on viral gene drive in herpesviruses.
+url: https://www.mariuswalter.com
+baseurl: ""
+lang: en-US
+timezone: America/Los_Angeles
+markdown: kramdown
+
+author:
+  name: Marius Walter
+  job_title: Senior Staff Scientist
+  employer: Fred Hutch Cancer Center
+  employer_url: https://www.fredhutch.org
+  location: Seattle, WA, USA
+  email: mwalter2@fredhutch.org
+  photo: /images/ProfilePic_2024-small.jpg
+  orcid: https://orcid.org/0000-0002-2476-9661
+  scholar: https://scholar.google.com/citations?user=bhVXNy0AAAAJ&hl=en
+  pubmed: https://www.ncbi.nlm.nih.gov/pubmed/?term=marius+walter
+  github: https://github.com/mariuswalter
+  linkedin: https://www.linkedin.com/in/marius-walter-762096100
+  bluesky: https://bsky.app/profile/mariusw.bsky.social
+
+# Binary assets (photos, PDFs) still served from the old site until copied over
+legacy_assets: https://www.mariuswalter.com
+
+nav:
+  - title: About
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: CV
+    url: /cv/
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+exclude:
+  - README.md

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="{{ site.lang | slice: 0, 2 }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign page_title = site.title %}
+  {% if page.title and page.title != "" %}{% assign page_title = page.title | append: ' | ' | append: site.title %}{% endif %}
+  {% assign page_desc = page.description | default: site.description %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc | escape }}">
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ page_desc | escape }}">
+  <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta property="og:image" content="{{ site.legacy_assets }}{{ site.author.photo }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  {% if page.url == '/' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "{{ site.author.name }}",
+    "jobTitle": "{{ site.author.job_title }}",
+    "affiliation": {"@type": "Organization", "name": "{{ site.author.employer }}", "url": "{{ site.author.employer_url }}"},
+    "url": "{{ site.url }}/",
+    "image": "{{ site.legacy_assets }}{{ site.author.photo }}",
+    "sameAs": ["{{ site.author.orcid }}", "{{ site.author.scholar }}", "{{ site.author.github }}", "{{ site.author.linkedin }}", "{{ site.author.bluesky }}"]
+  }
+  </script>
+  {% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/">{{ site.author.name }}</a>
+  <nav aria-label="Main">
+    {% for item in site.nav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+    <button id="theme" type="button" aria-label="Toggle dark mode">&#9680;</button>
+  </nav>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer>
+  <p>&copy; {{ 'now' | date: '%Y' }} {{ site.author.name }}, PhD</p>
+  <p>
+    <a href="{{ site.author.scholar }}" rel="me">Google Scholar</a>
+    <a href="{{ site.author.orcid }}" rel="me">ORCID</a>
+    <a href="{{ site.author.pubmed }}" rel="me">PubMed</a>
+    <a href="{{ site.author.github }}" rel="me">GitHub</a>
+    <a href="{{ site.author.linkedin }}" rel="me">LinkedIn</a>
+    <a href="{{ site.author.bluesky }}" rel="me">Bluesky</a>
+  </p>
+</footer>
+<script src="/assets/js/theme.js" defer></script>
+</body>
+</html>
