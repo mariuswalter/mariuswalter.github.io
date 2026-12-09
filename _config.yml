@@ -21,8 +21,8 @@ author:
   linkedin: https://www.linkedin.com/in/marius-walter-762096100
   bluesky: https://bsky.app/profile/mariusw.bsky.social
 
-# Binary assets (photos, PDFs) still served from the old site until copied over
-legacy_assets: https://www.mariuswalter.com
+# Images and PDFs are served from this repo (/images and /files)
+legacy_assets: ""
 
 nav:
   - title: About

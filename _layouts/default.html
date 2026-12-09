@@ -15,7 +15,7 @@
   <meta property="og:title" content="{{ page_title | escape }}">
   <meta property="og:description" content="{{ page_desc | escape }}">
   <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
-  <meta property="og:image" content="{{ site.legacy_assets }}{{ site.author.photo }}">
+  <meta property="og:image" content="{{ site.author.photo | absolute_url }}">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/main.css">
@@ -29,7 +29,7 @@
     "jobTitle": "{{ site.author.job_title }}",
     "affiliation": {"@type": "Organization", "name": "{{ site.author.employer }}", "url": "{{ site.author.employer_url }}"},
     "url": "{{ site.url }}/",
-    "image": "{{ site.legacy_assets }}{{ site.author.photo }}",
+    "image": "{{ site.author.photo | absolute_url }}",
     "sameAs": ["{{ site.author.orcid }}", "{{ site.author.scholar }}", "{{ site.author.github }}", "{{ site.author.linkedin }}", "{{ site.author.bluesky }}"]
   }
   </script>
