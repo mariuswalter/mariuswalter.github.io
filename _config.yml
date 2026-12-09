@@ -13,7 +13,7 @@ name                     : &name "Marius Walter, PhD."
 description              : &description "Marius Walter"
 url                      : https://www.mariuswalter.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "mariuswalter/mariuswalter.github.io"
+repository               : "mariuswalter/academic-site"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -30,22 +30,6 @@ comments:
     appid                :
     num_posts            : # 5 (default)
     colorscheme          : # "light" (default), "dark"
-staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
-  transforms:
-    email                : "md5"
-  generatedFields:
-    date:
-      type               : "date"
-      options:
-        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
   path                   : # blank (default) uses feed.xml
 logo: "/assets/images/logo_72x27.png"
@@ -73,11 +57,9 @@ social:
   links: # An array of links to social media profiles
 
 
-# Analytics
+# Analytics (Universal Analytics stopped working in 2023; set a GA4 or other provider here if wanted)
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          : "UA-213576616-1"
+  provider               :  false
 
 
 # Site Author
@@ -85,7 +67,7 @@ author:
   name             : "Marius Walter"
   avatar           : "ProfilePic_2024-small.jpg"
  # bio              : ""
-  bio              : "Virologist at the <a style='color: black;' href='https://www.fredhutch.org//'>Fred Hutch Cancer Center</a>"
+  bio              : "Virologist at the <a style='color: black;' href='https://www.fredhutch.org/'>Fred Hutch Cancer Center</a>"
   location         : "Seattle, USA"
   employer         : # "https://www.buckinstitute.org/"
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=marius+walter"
@@ -264,18 +246,9 @@ timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database
 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
 
 
 # Archives
@@ -294,17 +267,6 @@ category_archive:
 tag_archive:
   type: liquid
   path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
 
 
 # HTML Compression
